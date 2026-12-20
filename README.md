@@ -1,8 +1,16 @@
 # leaf-measure
 
-基于已发表 FAMeLeS 方法的叶片形态测量仓库与 Skill。它把 Fiji 宏工作流包装成可由 agent 调用、可在新数据上复用、并且可验证的分析流程。
-这个仓库包含共享 Python engine 和 canonical skill 源，不是只有一个独立 skill 包。
-`.agents/` 与 `.claude/` 下的 repo-local skills 由 `bootstrap` 或 `sync-skills` 在本地生成，不再作为 GitHub 上的长期跟踪目录。
+用 Fiji 和 FAMeLeS 批量测量叶片面积、周长、长宽和形状。可以在 Codex、Claude Code 中调用，也可以用 Python CLI 复现同一流程。
+
+Measure leaf area, perimeter, length, width, circularity and solidity from images with Fiji and FAMeLeS. Results default to pixels. Check the image scale before reporting physical units.
+
+<details>
+<summary>仓库结构与本地技能目录</summary>
+
+共享 Python 引擎和 Skill 源文件位于此仓库。`bootstrap` 或 `sync-skills` 会在本地生成 `.agents/` 和 `.claude/` 下的技能目录。
+
+</details>
+
 当前发布说明见 [docs/releases/v0.1.0.md](docs/releases/v0.1.0.md)。
 
 ![leaf-measure cover](docs/assets/cover.jpg)
