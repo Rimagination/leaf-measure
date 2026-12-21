@@ -2,6 +2,8 @@
   <img src="docs/assets/cover.jpg" alt="Leaf measurement" width="720">
 </p>
 
+<div align="center">
+
 # leaf-measure
 
 [简体中文](./README.md) · **English**
@@ -9,6 +11,8 @@
 Measure leaf area, perimeter, length, width, circularity and solidity from images with Fiji and FAMeLeS. Results default to pixels. Check the image scale before reporting physical units.
 
 [Quick start](#quick-start) · [Modes](#modes) · [Outputs](#outputs) · [Manual installation](#manual-installation)
+
+</div>
 
 Compare the outlines with the source image to check that individual leaves were segmented correctly, then verify the corresponding rows in `results.csv`.
 

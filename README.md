@@ -2,6 +2,8 @@
   <img src="docs/assets/cover.jpg" alt="叶片测量" width="720">
 </p>
 
+<div align="center">
+
 # leaf-measure
 
 **简体中文** · [English](./README.en.md)
@@ -13,6 +15,8 @@
 用 Fiji 和 FAMeLeS 批量测量叶片面积、周长、长宽和形状。可以在 Codex、Claude Code 中调用，也可以用 Python CLI 复现同一流程。
 
 [快速开始](#快速开始) · [两种分析模式](#两种分析模式) · [输出内容](#输出内容) · [手动安装](#手动安装)
+
+</div>
 
 测量结果默认使用像素单位。先对照轮廓图确认叶片被正确分开，再核对 `results.csv` 的记录。转换到实际长度和面积前，请确认图像比例尺。
 
